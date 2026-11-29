@@ -498,7 +498,120 @@ metadata:
     - 7
     - 8
     - 9
-  native_filter_configuration: []
+  native_filter_configuration:
+  - id: NATIVE_FILTER-3di52vjDFF5XlGVgqw4H9
+    type: NATIVE_FILTER
+    name: Container ID
+    filterType: filter_select
+    description: Filter container climate and spoilage risk analytics by container
+      ID.
+    targets:
+    - column:
+        name: CONTAINER_ID
+      datasetUuid: 5a0c60b3-f381-4938-8a4d-cf906574683d
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 8
+      - 9
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+      sortAscending: true
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+  - name: Date Range
+    filterType: filter_time
+    description: Filter container telemetry by selected date range.
+    type: NATIVE_FILTER
+    defaultValueQueriesData: null
+    requiredFirst: {}
+    controlValues:
+      enableEmptyFilter: false
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 7
+      - 8
+      - 9
+    id: NATIVE_FILTER-6_AZwonITej2K0x49T-__
+  - id: NATIVE_FILTER-d6eHgR0hx_RfSKRpsmUvA
+    type: NATIVE_FILTER
+    name: State
+    filterType: filter_select
+    description: Filter historical tomato market analytics by state.
+    targets:
+    - column:
+        name: STATE
+      datasetUuid: 937dde40-4831-47f6-a14a-ec9c27a8505a
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+  - id: NATIVE_FILTER-m1FrZWCzLC_Mh4wfZCS1a
+    type: NATIVE_FILTER
+    name: Market
+    filterType: filter_select
+    description: Filter historical tomato prices by agricultural market.
+    targets:
+    - column:
+        name: MARKET
+      datasetUuid: 2531b297-4551-4a8f-b34e-891d9b264184
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 9
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
   chart_customization_config: []
   timed_refresh_immune_slices: []
   expanded_slices: {}
