@@ -1,36 +1,87 @@
-# AtmoSync – Micro-Climate Arbitrage Analytics
+# AtmoSync - Micro-Climate Arbitrage Analytics
 
 ## About the Project
-AtmoSync (Micro-Climate Arbitrage Analytics) is a data engineering and analytics project that processes agricultural market prices and container telemetry data.
 
-The project uses Python, Apache Kafka, and Snowflake to ingest, store, and analyze data. SQL analytics identify price differences across agricultural markets to highlight potential arbitrage opportunities.
+AtmoSync is a data engineering and analytics platform for monitoring refrigerated container conditions, identifying spoilage risks and evaluating agricultural market opportunities.
 
-The agricultural dataset contains 12,672 processed price records.
-## Project Objectives
-- Understand the provided dataset
-- Clean and preprocess data
-- Perform data analysis
-- Identify relevant patterns and opportunities
-- Develop visualizations and a dashboard
+## Technology Stack
+
+- Python - Data processing and IoT simulation
+- Apache Kafka - Streaming data ingestion
+- Snowflake - Cloud data warehouse
+- dbt - Data transformation and validation
+- Apache Superset - Interactive analytics dashboard
+- Docker - Local service deployment
+- Windows Task Scheduler - Scheduled analytics execution
+- Slack Webhook - Optional alert delivery
+
+## System Architecture
+
+IoT Simulator -> Apache Kafka -> Snowflake -> dbt -> Superset
+
+Historical agricultural prices are integrated with simulated container telemetry to evaluate market opportunities and spoilage-aware rerouting.
+
+## Implemented Features
+
+- Agricultural price data ingestion and preprocessing
+- Simulated temperature, humidity and GPS telemetry
+- Container climate and exposure analytics
+- Demonstration spoilage risk estimation
+- Estimated time-to-spoilage calculation
+- Historical tomato market price analysis
+- State-level market price spread analysis
+- Distance-based market rerouting recommendations
+- Container health and telemetry freshness monitoring
+- Automated dbt builds and local alert reporting
+- Optional Slack notification integration
+- Snowflake query optimization using dbt table materialization
+- Interactive dashboard filters
+
+## Verified Results - December 3, 2026
+
+| Component | Result |
+|---|---|
+| Agricultural price records | 12,672 |
+| Container telemetry records | 75 |
+| Simulated containers | 3 |
+| dbt models | 11 |
+| dbt validation tests | 14 |
+| Market location seeds | 1 |
+| Total successful dbt operations | 26 |
+| Superset charts | 13 |
+| Superset datasets | 7 |
+| Dashboard sections | 8 |
+| Dashboard filters | 4 |
+| Latest verified dbt build duration | 9.82 seconds |
+
+## Automation
+
+The automation/run_dbt.ps1 script executes the dbt build and subsequently runs automation/send_alerts.py.
+
+Windows Task Scheduler has been configured for execution every 30 minutes. Manual scheduled-task execution was successfully verified.
+
+Local execution logs are stored under LOCALAPPDATA/AtmoSync/logs.
+
+Slack notifications require the ATMOSYNC_SLACK_WEBHOOK environment variable. Credentials must never be committed to GitHub.
+
+## Limitations
+
+- Container telemetry is simulated.
+- Spoilage estimates use demonstration thresholds and are not scientifically validated.
+- Market distances use approximate locations and straight-line calculations.
+- Historical market prices are not live selling prices.
+- Transportation costs and net profitability are not included.
+- Continuous unattended Kafka ingestion is not yet implemented.
+- Actual Slack delivery has not been tested.
+- Recurring unattended execution requires further verification.
+- Query optimization uses regular materialized dbt tables, not native Snowflake materialized views or clustering.
+
+## Project Status
+
+The local end-to-end analytics pipeline has been successfully tested with fresh simulated telemetry. Final deployment and production-level validation remain future work.
 
 ## Team Members
 1. Venkata Karthik
 2. Aditya Singh
 3. Abhishek
 4. Fourth team member
-
-## Project Status
-**Status: Data ingestion and initial analytics completed.**
-
-### Completed Work
-- Cleaned and processed 12,672 agricultural price records.
-- Set up Apache Kafka topics for agricultural prices and container telemetry.
-- Ingested 15 container telemetry records into Snowflake.
-- Loaded 12,672 agricultural price records into Snowflake.
-- Created SQL views for agricultural prices and market arbitrage analysis.
-- Generated a top-10 price differences visualization and price opportunities CSV.
-
-### Next Steps
-- Develop the interactive analytics dashboard.
-- Integrate weather and micro-climate data.
-- Extend the analysis to account for transportation costs and profitability.

@@ -1,0 +1,55 @@
+{{ config(materialized='view') }}
+
+WITH container_status AS (
+    SELECT
+        CONTAINER_ID,
+        EVENT_TIMESTAMP,
+        TEMPERATURE_C,
+        HUMIDITY_PERCENT,
+        DEMO_SPOILAGE_RISK_SCORE,
+        DEMO_SPOILAGE_RISK,
+        DEMO_TIME_TO_SPOILAGE_HOURS,
+        DEMO_URGENCY_STATUS,
+        DATEDIFF(
+            'minute',
+            EVENT_TIMESTAMP,
+            CURRENT_TIMESTAMP()
+        ) AS TELEMETRY_AGE_MINUTES
+    FROM {{ ref('tomato_time_to_spoilage') }}
+),
+
+route_status AS (
+    SELECT
+        CONTAINER_ID,
+        COUNT_IF(
+            DEMO_ROUTE_STATUS = 'FEASIBLE'
+        ) AS FEASIBLE_ROUTES
+    FROM {{ ref('tomato_market_rerouting') }}
+    GROUP BY CONTAINER_ID
+)
+
+SELECT
+    C.*,
+    COALESCE(R.FEASIBLE_ROUTES, 0) AS FEASIBLE_ROUTES,
+
+    CASE
+        WHEN C.TELEMETRY_AGE_MINUTES IS NULL
+            THEN 'MISSING TELEMETRY TIMESTAMP'
+        WHEN C.TELEMETRY_AGE_MINUTES < 0
+            THEN 'INVALID TELEMETRY TIMESTAMP'
+        WHEN C.TELEMETRY_AGE_MINUTES > 60
+            THEN 'STALE TELEMETRY'
+        WHEN C.DEMO_TIME_TO_SPOILAGE_HOURS IS NULL
+            THEN 'INSUFFICIENT DATA'
+        WHEN C.DEMO_TIME_TO_SPOILAGE_HOURS <= 12
+            THEN 'CRITICAL SPOILAGE'
+        WHEN C.DEMO_SPOILAGE_RISK = 'HIGH'
+            THEN 'HIGH SPOILAGE RISK'
+        WHEN COALESCE(R.FEASIBLE_ROUTES, 0) = 0
+            THEN 'NO FEASIBLE ROUTE'
+        ELSE 'NORMAL'
+    END AS ALERT_STATUS
+
+FROM container_status C
+LEFT JOIN route_status R
+    ON C.CONTAINER_ID = R.CONTAINER_ID

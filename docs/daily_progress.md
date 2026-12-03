@@ -106,3 +106,57 @@ Successfully implemented and tested the simulated IoT telemetry producer for Atm
 - Integrate Kafka telemetry streams with Snowflake.
 - Create raw telemetry tables for downstream analytics.
 
+
+## December 3, 2026 - Automation and Final Pipeline Validation
+
+### Objective
+
+Complete analytics automation, optimize Snowflake queries, implement container alerts and validate the end-to-end data pipeline.
+
+### Work Completed
+
+- Implemented automated dbt execution using PowerShell.
+- Configured Windows Task Scheduler with a 30-minute interval.
+- Verified scheduled-task execution and local logging.
+- Converted market arbitrage and state price spread models into dbt tables.
+- Verified analytical results remained consistent after materialization.
+- Performed preliminary Snowflake query performance comparisons.
+- Developed the container_alerts dbt model.
+- Added validation tests for alert status.
+- Implemented a dbt macro to retrieve active container alerts.
+- Developed Python-based local alert reporting.
+- Added optional Slack webhook delivery and duplicate notification suppression.
+- Published 15 fresh simulated IoT readings through Kafka.
+- Successfully ingested the new telemetry into Snowflake.
+- Increased total telemetry records from 60 to 75.
+- Verified all three containers contain 25 records each.
+- Successfully completed all 26 dbt build operations.
+- Verified that stale telemetry alerts cleared after fresh ingestion.
+- Detected a high spoilage risk alert for CONT-003.
+- Added the Container Health and Alert Monitoring chart in Superset.
+- Verified the Container ID filter on the new chart.
+
+### Preliminary Performance Results
+
+- Market arbitrage query scanned bytes reduced from 317952 to 230400.
+- State price spread query scanned bytes reduced from 317952 to 1536.
+- These measurements are preliminary and may be influenced by caching and execution conditions.
+
+### Final Validation Results
+
+- dbt models: 11
+- Data tests passed: 14
+- Seed operations: 1
+- Total successful operations: 26
+- Latest verified build duration: 9.82 seconds
+- Dashboard charts: 13
+- Dashboard datasets: 7
+- Telemetry records: 75
+
+### Limitations
+
+Actual Slack delivery, unattended recurring execution and continuous Kafka ingestion require further validation. Spoilage and rerouting calculations remain demonstration estimates.
+
+### Result
+
+Successfully demonstrated the local AtmoSync pipeline from simulated IoT telemetry through Kafka, Snowflake, dbt, Superset and automated local alert reporting.

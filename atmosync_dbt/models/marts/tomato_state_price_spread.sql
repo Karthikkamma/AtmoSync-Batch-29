@@ -1,3 +1,5 @@
+{{ config(materialized='table') }}
+
 -- Historical tomato price spread by state.
 -- Provisional threshold excludes unusually low market averages.
 -- Price spread does not represent actual arbitrage profit.

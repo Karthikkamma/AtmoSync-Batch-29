@@ -1,3 +1,5 @@
+{{ config(materialized='table') }}
+
 WITH market_prices AS (
     SELECT
         COMMODITY,

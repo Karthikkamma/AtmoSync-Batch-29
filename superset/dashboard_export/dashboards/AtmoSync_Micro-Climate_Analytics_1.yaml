@@ -63,6 +63,20 @@ position:
     - GRID_ID
     - ROW-_j1xVWrTymqX4empAbsBf
     type: CHART
+  CHART-explore-13-1:
+    children: []
+    id: CHART-explore-13-1
+    meta:
+      chartId: 13
+      height: 30
+      sliceName: Container Health and Alert Monitoring
+      uuid: 559429cc-1533-47df-8809-8238a24e0898
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-i0Asu4bSp3x3dj4YLrQAz
+    type: CHART
   CHART-explore-2-1:
     children: []
     id: CHART-explore-2-1
@@ -200,6 +214,9 @@ position:
     - HEADER-YcNTRA5qt6kB-cIwMSYyn
     - ROW-t4HZSW3rIUY_09-Xelcaz
     - ROW-_j1xVWrTymqX4empAbsBf
+    - HEADER-YNjweBS9eaCzmAswccMqg
+    - ROW-xiQ0Nt3bNHkEEsYbMBULT
+    - ROW-i0Asu4bSp3x3dj4YLrQAz
     id: GRID_ID
     parents:
     - ROOT_ID
@@ -248,6 +265,17 @@ position:
     - ROOT_ID
     - GRID_ID
     type: HEADER
+  HEADER-YNjweBS9eaCzmAswccMqg:
+    children: []
+    id: HEADER-YNjweBS9eaCzmAswccMqg
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: 08 | Container Health and Automated Alert Monitoring
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: HEADER
   HEADER-YcNTRA5qt6kB-cIwMSYyn:
     children: []
     id: HEADER-YcNTRA5qt6kB-cIwMSYyn
@@ -290,10 +318,9 @@ position:
     children: []
     id: MARKDOWN-87hI5jMkm0ONAjj72EDw4
     meta:
-      code: Compare historical tomato prices across agricultural markets to identify
-        potential market arbitrage opportunities. Higher average modal prices indicate
-        potential selling markets, but actual profitability depends on transportation
-        costs, spoilage risk and market conditions.
+      code: Compare historical tomato prices across agricultural markets to identify potential market
+        arbitrage opportunities. Higher average modal prices indicate potential selling markets, but actual
+        profitability depends on transportation costs, spoilage risk and market conditions.
       height: 10
       width: 12
     parents:
@@ -305,13 +332,11 @@ position:
     children: []
     id: MARKDOWN-IwPDJGpl49db7xSU487C4
     meta:
-      code: 'Analyze historical tomato price differences across agricultural markets
-        within each state to identify potential arbitrage opportunities. The price
-        spread represents the difference between the highest and lowest average market
-        prices. A provisional threshold of 100 excludes unusually low market averages.
-        These historical price spreads indicate potential opportunities, not actual
-        profits, as transportation costs, spoilage risk and market conditions must
-        also be considered.
+      code: 'Analyze historical tomato price differences across agricultural markets within each state
+        to identify potential arbitrage opportunities. The price spread represents the difference between
+        the highest and lowest average market prices. A provisional threshold of 100 excludes unusually
+        low market averages. These historical price spreads indicate potential opportunities, not actual
+        profits, as transportation costs, spoilage risk and market conditions must also be considered.
 
         '
       height: 16
@@ -325,10 +350,9 @@ position:
     children: []
     id: MARKDOWN-KRJRRFTaIY68ZNixN8lMa
     meta:
-      code: Analyze simulated tomato spoilage risk using container temperature and
-        humidity readings. The demonstration risk score ranges from 0 to 100, with
-        higher scores indicating greater modeled risk. This is an illustrative model,
-        not a scientifically validated prediction.
+      code: Analyze simulated tomato spoilage risk using container temperature and humidity readings.
+        The demonstration risk score ranges from 0 to 100, with higher scores indicating greater modeled
+        risk. This is an illustrative model, not a scientifically validated prediction.
       height: 10
       width: 12
     parents:
@@ -340,10 +364,9 @@ position:
     children: []
     id: MARKDOWN-KWcOSlkn9vgXI5j-wLaD2
     meta:
-      code: This section analyzes the estimated remaining shelf life of tomatoes using
-        container temperature, humidity and spoilage risk scores. It identifies feasible
-        alternative markets by comparing estimated transportation time, remaining
-        shelf life and historical market prices.
+      code: This section analyzes the estimated remaining shelf life of tomatoes using container temperature,
+        humidity and spoilage risk scores. It identifies feasible alternative markets by comparing estimated
+        transportation time, remaining shelf life and historical market prices.
       height: 11
       width: 12
     parents:
@@ -351,13 +374,26 @@ position:
     - GRID_ID
     - ROW-xVXNH6EXdZhy-u4oVui60
     type: MARKDOWN
+  MARKDOWN-PWOHUzVJXnKTqPliau6WC:
+    children: []
+    id: MARKDOWN-PWOHUzVJXnKTqPliau6WC
+    meta:
+      code: Monitors container temperature, humidity, estimated spoilage risk, remaining shelf life, telemetry
+        freshness and alert status.
+      height: 7
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-xiQ0Nt3bNHkEEsYbMBULT
+    type: MARKDOWN
   MARKDOWN-T55qyO6bR64u2T02oaYfB:
     children: []
     id: MARKDOWN-T55qyO6bR64u2T02oaYfB
     meta:
-      code: Monitor simulated IoT sensor readings across transportation containers.
-        Track temperature, humidity and telemetry trends to identify unfavorable storage
-        conditions and support cold-chain decision-making.
+      code: Monitor simulated IoT sensor readings across transportation containers. Track temperature,
+        humidity and telemetry trends to identify unfavorable storage conditions and support cold-chain
+        decision-making.
       height: 9
       width: 12
     parents:
@@ -369,11 +405,10 @@ position:
     children: []
     id: MARKDOWN-WvJwTsPX0hR3oSnOYXosI
     meta:
-      code: This section identifies the most suitable alternative tomato markets for
-        each container by analyzing historical market prices, estimated transportation
-        distance, travel time and remaining shelf life. The recommendation model prioritizes
-        higher-priced markets that can be reached within the estimated spoilage time,
-        including a two-hour safety buffer.
+      code: This section identifies the most suitable alternative tomato markets for each container by
+        analyzing historical market prices, estimated transportation distance, travel time and remaining
+        shelf life. The recommendation model prioritizes higher-priced markets that can be reached within
+        the estimated spoilage time, including a two-hour safety buffer.
       height: 12
       width: 12
     parents:
@@ -385,10 +420,9 @@ position:
     children: []
     id: MARKDOWN-iVu62s-UfYcGYfqX4LSeE
     meta:
-      code: This section evaluates the estimated remaining safety margin for each
-        container after accounting for transportation time and a two-hour safety buffer.
-        Positive safety margins indicate feasible market destinations under the demonstration
-        assumptions.
+      code: This section evaluates the estimated remaining safety margin for each container after accounting
+        for transportation time and a two-hour safety buffer. Positive safety margins indicate feasible
+        market destinations under the demonstration assumptions.
       height: 10
       width: 12
     parents:
@@ -493,6 +527,16 @@ position:
     - ROOT_ID
     - GRID_ID
     type: ROW
+  ROW-i0Asu4bSp3x3dj4YLrQAz:
+    children:
+    - CHART-explore-13-1
+    id: ROW-i0Asu4bSp3x3dj4YLrQAz
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
   ROW-nlY9GrZdEvvsOtxZn4laR:
     children:
     - CHART-explore-8-1
@@ -545,6 +589,16 @@ position:
     - ROOT_ID
     - GRID_ID
     type: ROW
+  ROW-xiQ0Nt3bNHkEEsYbMBULT:
+    children:
+    - MARKDOWN-PWOHUzVJXnKTqPliau6WC
+    id: ROW-xiQ0Nt3bNHkEEsYbMBULT
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
   ROW-z4uC5pLuzgKwQA_YlfTSH:
     children:
     - CHART-explore-9-1
@@ -561,9 +615,12 @@ metadata:
   - AVG(HUMIDITY_PERCENT)
   - AVG(TEMPERATURE_C)
   map_label_colors:
+    AVG(TEMPERATURE_C): '#1FA8C9'
+    AVG(HUMIDITY_PERCENT): '#1FA8C9'
+    MAX_BY(TEMPERATURE_C, EVENT_TIMESTAMP): '#1FA8C9'
     AVG(DEMO_SPOILAGE_RISK_SCORE): '#1FA8C9'
-    MAX(STATE_PRICE_SPREAD): '#1FA8C9'
     AVG(AVG_MODAL_PRICE): '#1FA8C9'
+    MAX(STATE_PRICE_SPREAD): '#1FA8C9'
     AVG(DEMO_TIME_TO_SPOILAGE_HOURS): '#1FA8C9'
     AVG(DEMO_SAFETY_MARGIN_HOURS): '#1FA8C9'
   label_colors: {}
@@ -584,6 +641,7 @@ metadata:
         - 10
         - 11
         - 12
+        - 13
     '3':
       id: 3
       crossFilters:
@@ -600,6 +658,7 @@ metadata:
         - 10
         - 11
         - 12
+        - 13
     '4':
       id: 4
       crossFilters:
@@ -616,6 +675,7 @@ metadata:
         - 10
         - 11
         - 12
+        - 13
     '5':
       id: 5
       crossFilters:
@@ -632,6 +692,7 @@ metadata:
         - 10
         - 11
         - 12
+        - 13
     '6':
       id: 6
       crossFilters:
@@ -648,6 +709,7 @@ metadata:
         - 10
         - 11
         - 12
+        - 13
     '7':
       id: 7
       crossFilters:
@@ -664,6 +726,7 @@ metadata:
         - 10
         - 11
         - 12
+        - 13
     '8':
       id: 8
       crossFilters:
@@ -680,6 +743,7 @@ metadata:
         - 10
         - 11
         - 12
+        - 13
     '9':
       id: 9
       crossFilters:
@@ -696,6 +760,7 @@ metadata:
         - 10
         - 11
         - 12
+        - 13
     '10':
       id: 10
       crossFilters:
@@ -712,6 +777,7 @@ metadata:
         - 9
         - 11
         - 12
+        - 13
     '11':
       id: 11
       crossFilters:
@@ -728,6 +794,7 @@ metadata:
         - 9
         - 10
         - 12
+        - 13
     '12':
       id: 12
       crossFilters:
@@ -744,6 +811,24 @@ metadata:
         - 9
         - 10
         - 11
+        - 13
+    '13':
+      id: 13
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
   global_chart_configuration:
     scope:
       rootPath:
@@ -762,13 +847,13 @@ metadata:
     - 10
     - 11
     - 12
+    - 13
   native_filter_configuration:
   - id: NATIVE_FILTER-3di52vjDFF5XlGVgqw4H9
     type: NATIVE_FILTER
     name: Container ID
     filterType: filter_select
-    description: Filter container climate and spoilage risk analytics by container
-      ID.
+    description: Filter container climate and spoilage risk analytics by container ID.
     targets:
     - column:
         name: CONTAINER_ID
@@ -793,6 +878,19 @@ metadata:
       ownState: {}
     cascadeParentIds: []
     sortMetric: null
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 10
+    - 11
+    - 12
+    - 13
+    tabsInScope: []
   - name: Date Range
     filterType: filter_time
     description: Filter container telemetry by selected date range.
@@ -805,16 +903,25 @@ metadata:
       rootPath:
       - ROOT_ID
       excluded:
-      - 10
-      - 11
       - 7
       - 8
       - 9
+      - 10
+      - 11
       - 12
+      - 13
     id: NATIVE_FILTER-6_AZwonITej2K0x49T-__
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    tabsInScope: []
   - id: NATIVE_FILTER-d6eHgR0hx_RfSKRpsmUvA
     type: NATIVE_FILTER
-    name: "\tState"
+    name: State
     filterType: filter_select
     description: Filter historical tomato market analytics by state.
     targets:
@@ -826,15 +933,16 @@ metadata:
       - ROOT_ID
       excluded:
       - 1
-      - 10
-      - 11
       - 2
       - 3
       - 4
       - 5
       - 6
       - 7
+      - 10
+      - 11
       - 12
+      - 13
     controlValues:
       enableEmptyFilter: false
       defaultToFirstItem: false
@@ -848,9 +956,13 @@ metadata:
       ownState: {}
     cascadeParentIds: []
     sortMetric: null
+    chartsInScope:
+    - 8
+    - 9
+    tabsInScope: []
   - id: NATIVE_FILTER-m1FrZWCzLC_Mh4wfZCS1a
     type: NATIVE_FILTER
-    name: "\tMarket"
+    name: Market
     filterType: filter_select
     description: Filter historical tomato prices by agricultural market.
     targets:
@@ -862,8 +974,6 @@ metadata:
       - ROOT_ID
       excluded:
       - 1
-      - 10
-      - 11
       - 2
       - 3
       - 4
@@ -871,7 +981,10 @@ metadata:
       - 6
       - 7
       - 9
+      - 10
+      - 11
       - 12
+      - 13
     controlValues:
       enableEmptyFilter: false
       defaultToFirstItem: false
@@ -885,6 +998,9 @@ metadata:
       ownState: {}
     cascadeParentIds: []
     sortMetric: null
+    chartsInScope:
+    - 8
+    tabsInScope: []
   chart_customization_config: []
   timed_refresh_immune_slices: []
   expanded_slices: {}
