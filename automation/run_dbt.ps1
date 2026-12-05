@@ -2,7 +2,23 @@ $ErrorActionPreference = "Stop"
 
 $projectRoot = Split-Path -Parent $PSScriptRoot
 $dbtProject = Join-Path $projectRoot "atmosync_dbt"
-$dbtExe = "C:\PythonTest\dbtenv\Scripts\dbt.exe"
+if ($env:ATMOSYNC_DBT_EXE) {
+    $dbtExe = $env:ATMOSYNC_DBT_EXE
+} else {
+    $dbtCommand = Get-Command dbt -CommandType Application -ErrorAction SilentlyContinue
+
+    if (-not $dbtCommand) {
+        throw "dbt not found. Activate the dbt environment or configure ATMOSYNC_DBT_EXE."
+    }
+
+    $dbtExe = $dbtCommand.Source
+}
+
+if (-not (Test-Path -LiteralPath $dbtExe -PathType Leaf)) {
+    throw "Configured dbt executable does not exist."
+}
+
+$env:ATMOSYNC_DBT_EXE = $dbtExe
 $logDir = Join-Path $env:LOCALAPPDATA "AtmoSync\logs"
 
 New-Item -ItemType Directory -Path $logDir -Force | Out-Null

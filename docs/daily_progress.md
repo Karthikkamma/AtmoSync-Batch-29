@@ -160,3 +160,35 @@ Actual Slack delivery, unattended recurring execution and continuous Kafka inges
 ### Result
 
 Successfully demonstrated the local AtmoSync pipeline from simulated IoT telemetry through Kafka, Snowflake, dbt, Superset and automated local alert reporting.
+
+## December 5, 2026 - Automation Reliability and Scenario Validation
+
+### Completed Work
+- Removed machine-specific dbt executable dependencies from automation scripts.
+- Added configurable executable discovery using ATMOSYNC_DBT_EXE and PATH.
+- Verified Kafka consumer offsets: current 75, latest 75, lag 0.
+- Created four reusable dbt business logic macros.
+- Added six spoilage estimation scenarios.
+- Added six market rerouting scenarios.
+- Added eleven container alert scenarios.
+- Integrated reusable macros into three existing analytics models.
+- Validated boundary conditions, missing data and alert priority.
+- Successfully executed the complete dbt automation workflow.
+
+### Validation Results
+- dbt models: 11
+- Data validation tests: 17
+- Seed files: 1
+- Controlled scenarios: 23
+- Successful build operations: 29 out of 29
+- Build execution time: 13.12 seconds
+- Failed operations: 0
+- Automation exit code: 0
+- Kafka consumer lag: 0
+
+### Limitations
+- Spoilage estimates remain demonstration formulas.
+- Synthetic scenarios do not modify original telemetry records.
+- Kafka ingestion is not continuously running.
+- Scheduled automation remains disabled.
+- Slack delivery has not been verified.

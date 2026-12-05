@@ -71,15 +71,11 @@ feasibility AS (
             - DEMO_SAFETY_BUFFER_HOURS
             AS DEMO_SAFETY_MARGIN_HOURS,
 
-        CASE
-            WHEN DEMO_TRAVEL_HOURS IS NULL
-                OR DEMO_TIME_TO_SPOILAGE_HOURS IS NULL
-                THEN 'UNKNOWN'
-            WHEN DEMO_TRAVEL_HOURS + DEMO_SAFETY_BUFFER_HOURS
-                < DEMO_TIME_TO_SPOILAGE_HOURS
-                THEN 'FEASIBLE'
-            ELSE 'INFEASIBLE'
-        END AS DEMO_ROUTE_STATUS
+        {{ demo_route_status(
+            'DEMO_TRAVEL_HOURS',
+            'DEMO_TIME_TO_SPOILAGE_HOURS',
+            'DEMO_SAFETY_BUFFER_HOURS'
+        ) }} AS DEMO_ROUTE_STATUS
     FROM travel
 ),
 

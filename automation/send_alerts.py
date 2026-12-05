@@ -1,16 +1,21 @@
 import os
 import subprocess
+import shutil
 from pathlib import Path
 from datetime import datetime
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 DBT_PROJECT = ROOT / "atmosync_dbt"
-DBT_EXE = Path(__file__).resolve().parent
-DBT_EXE = Path(os.environ.get(
-    "ATMOSYNC_DBT_EXE",
-    r"C:\PythonTest\dbtenv\Scripts\dbt.exe"
-))
+configured_dbt = os.environ.get("ATMOSYNC_DBT_EXE") or shutil.which("dbt")
+
+if not configured_dbt:
+    raise SystemExit("dbt not found. Configure ATMOSYNC_DBT_EXE or activate the dbt environment.")
+
+DBT_EXE = Path(configured_dbt)
+
+if not DBT_EXE.is_file():
+    raise SystemExit("Configured dbt executable does not exist.")
 
 LOG_DIR = Path(os.environ["LOCALAPPDATA"]) / "AtmoSync" / "logs"
 LOG_DIR.mkdir(parents=True, exist_ok=True)

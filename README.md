@@ -85,3 +85,29 @@ The local end-to-end analytics pipeline has been successfully tested with fresh 
 2. Aditya Singh
 3. Abhishek
 4. Fourth team member
+
+## Automation Portability and Scenario Testing
+
+The automation scripts support configurable dbt executable discovery.
+
+Activate the dbt Python environment or configure ATMOSYNC_DBT_EXE
+with the absolute path to the dbt executable.
+
+Run the complete workflow from the project root:
+
+    powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\automation\run_dbt.ps1"
+
+The project includes four reusable business logic macros and
+23 controlled scenarios covering spoilage estimation, market
+rerouting feasibility, missing data and container alert priorities.
+
+Latest validation on December 5, 2026:
+- 11 dbt models
+- 17 passing data tests
+- 1 seed file
+- 29 successful build operations
+- Zero Kafka consumer lag at the time of verification
+
+Unattended scheduled execution requires a persistent executable
+configuration and appropriate Snowflake credentials.
+The local scheduled task is currently disabled.

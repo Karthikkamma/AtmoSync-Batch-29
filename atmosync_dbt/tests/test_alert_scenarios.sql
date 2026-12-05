@@ -1,0 +1,36 @@
+WITH scenarios AS (
+    SELECT
+        COLUMN1 AS SCENARIO,
+        COLUMN2 AS AGE_MINUTES,
+        COLUMN3 AS SHELF_HOURS,
+        COLUMN4 AS RISK_LEVEL,
+        COLUMN5 AS FEASIBLE_ROUTES,
+        COLUMN6 AS EXPECTED_ALERT
+    FROM VALUES
+        ('NORMAL', 5, 72, 'LOW', 6, 'NORMAL'),
+        ('STALE', 120, 72, 'LOW', 6, 'STALE TELEMETRY'),
+        ('FUTURE TIMESTAMP', -5, 72, 'LOW', 6, 'INVALID TELEMETRY TIMESTAMP'),
+        ('MISSING TIMESTAMP', NULL, 72, 'LOW', 6, 'MISSING TELEMETRY TIMESTAMP'),
+        ('MISSING SHELF', 5, NULL, 'LOW', 6, 'INSUFFICIENT DATA'),
+        ('CRITICAL', 5, 8, 'HIGH', 0, 'CRITICAL SPOILAGE'),
+        ('HIGH RISK', 5, 30, 'HIGH', 6, 'HIGH SPOILAGE RISK'),
+        ('NO ROUTE', 5, 30, 'MEDIUM', 0, 'NO FEASIBLE ROUTE'),
+        ('STALE PRIORITY', 120, 8, 'HIGH', 0, 'STALE TELEMETRY'),
+        ('AGE BOUNDARY', 60, 72, 'LOW', 6, 'NORMAL'),
+        ('SHELF BOUNDARY', 5, 12, 'HIGH', 0, 'CRITICAL SPOILAGE')
+),
+
+validated AS (
+    SELECT *,
+        {{ demo_alert_status(
+            'AGE_MINUTES',
+            'SHELF_HOURS',
+            'RISK_LEVEL',
+            'FEASIBLE_ROUTES'
+        ) }} AS ACTUAL_ALERT
+    FROM scenarios
+)
+
+SELECT *
+FROM validated
+WHERE ACTUAL_ALERT IS DISTINCT FROM EXPECTED_ALERT
