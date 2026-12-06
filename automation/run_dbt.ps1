@@ -1,9 +1,13 @@
+param(
+    [string]$DbtExecutable = $env:ATMOSYNC_DBT_EXE
+)
+
 $ErrorActionPreference = "Stop"
 
 $projectRoot = Split-Path -Parent $PSScriptRoot
 $dbtProject = Join-Path $projectRoot "atmosync_dbt"
-if ($env:ATMOSYNC_DBT_EXE) {
-    $dbtExe = $env:ATMOSYNC_DBT_EXE
+if ($DbtExecutable) {
+    $dbtExe = $DbtExecutable
 } else {
     $dbtCommand = Get-Command dbt -CommandType Application -ErrorAction SilentlyContinue
 

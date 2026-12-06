@@ -37,22 +37,22 @@ Historical agricultural prices are integrated with simulated container telemetry
 - Snowflake query optimization using dbt table materialization
 - Interactive dashboard filters
 
-## Verified Results - December 3, 2026
+## Verified Results - December 6, 2026
 
 | Component | Result |
 |---|---|
 | Agricultural price records | 12,672 |
-| Container telemetry records | 75 |
+| Container telemetry records | 90 |
 | Simulated containers | 3 |
 | dbt models | 11 |
-| dbt validation tests | 14 |
+| dbt validation tests | 17 |
 | Market location seeds | 1 |
-| Total successful dbt operations | 26 |
+| Total successful dbt operations | 29 |
 | Superset charts | 13 |
 | Superset datasets | 7 |
 | Dashboard sections | 8 |
 | Dashboard filters | 4 |
-| Latest verified dbt build duration | 9.82 seconds |
+| Latest verified dbt build duration | 15.32 seconds |
 
 ## Automation
 
@@ -101,7 +101,7 @@ The project includes four reusable business logic macros and
 23 controlled scenarios covering spoilage estimation, market
 rerouting feasibility, missing data and container alert priorities.
 
-Latest validation on December 5, 2026:
+Latest validation on December 6, 2026:
 - 11 dbt models
 - 17 passing data tests
 - 1 seed file
@@ -111,3 +111,23 @@ Latest validation on December 5, 2026:
 Unattended scheduled execution requires a persistent executable
 configuration and appropriate Snowflake credentials.
 The local scheduled task is currently disabled.
+
+## Final Integration Validation - December 6, 2026
+
+- Generated and ingested 15 fresh simulated IoT telemetry records.
+- Verified 90 telemetry records across three containers.
+- Confirmed zero Kafka consumer lag after ingestion.
+- Successfully completed all 29 dbt build operations.
+- Passed all 17 data validation tests.
+- Evaluated 18 candidate market routes.
+- Identified three recommended routes and 15 alternatives.
+- Verified fresh telemetry and container alert classification.
+- Added an explicit DbtExecutable parameter for scheduled execution.
+- Updated Windows Task Scheduler action and working directory.
+- Verified manual automation execution with exit code 0.
+
+The scheduled task is intended to remain disabled when not needed
+to avoid unnecessary Snowflake credit consumption.
+
+See docs/deployment_guide.md for setup, execution, validation
+and operational limitations.
