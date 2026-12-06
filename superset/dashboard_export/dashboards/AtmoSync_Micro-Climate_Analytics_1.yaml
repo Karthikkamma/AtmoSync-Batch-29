@@ -1,0 +1,1012 @@
+dashboard_title: AtmoSync Micro-Climate Analytics
+description: null
+css: ''
+slug: null
+certified_by: ''
+certification_details: ''
+published: false
+uuid: d5aaacbe-abdd-4981-bfae-8ff2473653b8
+position:
+  CHART-explore-1-1:
+    children: []
+    id: CHART-explore-1-1
+    meta:
+      chartId: 1
+      height: 50
+      sliceName: Total Telemetry Records
+      uuid: 9f639fd4-0059-4409-b92e-e0895d838289
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-NGfBbn4JkkkzjGwEc6Z8a
+    type: CHART
+  CHART-explore-10-1:
+    children: []
+    id: CHART-explore-10-1
+    meta:
+      chartId: 10
+      height: 50
+      sliceName: Estimated Demo Time-to-Spoilage by Container
+      uuid: 82f7bd37-ff64-48a9-9ecf-98c055d2030d
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-5lD8_q5XxthtpGgE9vgb2
+    type: CHART
+  CHART-explore-11-1:
+    children: []
+    id: CHART-explore-11-1
+    meta:
+      chartId: 11
+      height: 36
+      sliceName: Recommended Demo Tomato Markets by Container
+      uuid: 2b81a25a-722f-4032-83c1-0814b4466b38
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-McsgxYjF5319wwqDWIWzs
+    type: CHART
+  CHART-explore-12-1:
+    children: []
+    id: CHART-explore-12-1
+    meta:
+      chartId: 12
+      height: 50
+      sliceName: Estimated Demo Rerouting Safety Margin by Container
+      uuid: c1d6a3b5-9606-4cfd-a6bb-215318711e0f
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-_j1xVWrTymqX4empAbsBf
+    type: CHART
+  CHART-explore-13-1:
+    children: []
+    id: CHART-explore-13-1
+    meta:
+      chartId: 13
+      height: 30
+      sliceName: Container Health and Alert Monitoring
+      uuid: 559429cc-1533-47df-8809-8238a24e0898
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-i0Asu4bSp3x3dj4YLrQAz
+    type: CHART
+  CHART-explore-2-1:
+    children: []
+    id: CHART-explore-2-1
+    meta:
+      chartId: 2
+      height: 50
+      sliceName: Container Temperature Trend
+      uuid: 6491b434-b092-4006-a6f5-58906a7ced94
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-NGfBbn4JkkkzjGwEc6Z8a
+    type: CHART
+  CHART-explore-3-1:
+    children: []
+    id: CHART-explore-3-1
+    meta:
+      chartId: 3
+      height: 50
+      sliceName: Container Humidity Trend
+      uuid: cd41a99d-b5ab-4207-9a09-3f52cc93f34d
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-NGfBbn4JkkkzjGwEc6Z8a
+    type: CHART
+  CHART-explore-4-1:
+    children: []
+    id: CHART-explore-4-1
+    meta:
+      chartId: 4
+      height: 50
+      sliceName: Average Temperature by Container
+      uuid: fa94830d-0b31-40d1-8fc6-87e7e4dccd2a
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-sPDQ6SFkvvKdnXxc-4JTs
+    type: CHART
+  CHART-explore-5-1:
+    children: []
+    id: CHART-explore-5-1
+    meta:
+      chartId: 5
+      height: 50
+      sliceName: Average Humidity by Container
+      uuid: 0af148c0-8480-41a5-8911-8b2d082bb957
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-sPDQ6SFkvvKdnXxc-4JTs
+    type: CHART
+  CHART-explore-6-1:
+    children: []
+    id: CHART-explore-6-1
+    meta:
+      chartId: 6
+      height: 50
+      sliceName: Latest Temperature by Container
+      uuid: f080b735-b4d6-4689-b6f7-0491eb13307e
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-sPDQ6SFkvvKdnXxc-4JTs
+    type: CHART
+  CHART-explore-7-1:
+    children: []
+    id: CHART-explore-7-1
+    meta:
+      chartId: 7
+      height: 51
+      sliceName: Average Demo Tomato Spoilage Risk by Container
+      uuid: a302a77b-0283-45c5-9816-31fc449e1fd0
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-2QeeUGf22x7uOIVr9NTba
+    type: CHART
+  CHART-explore-8-1:
+    children: []
+    id: CHART-explore-8-1
+    meta:
+      chartId: 8
+      height: 50
+      sliceName: Top 10 Tomato Markets by Average Modal Price
+      uuid: c7a13aa8-94c7-4468-84b0-c67142ff1562
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-nlY9GrZdEvvsOtxZn4laR
+    type: CHART
+  CHART-explore-9-1:
+    children: []
+    id: CHART-explore-9-1
+    meta:
+      chartId: 9
+      height: 50
+      sliceName: Top 10 States by Historical Tomato Price Spread
+      uuid: ba3227e8-e9cd-41bb-97e8-69abb3e4fa9d
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-z4uC5pLuzgKwQA_YlfTSH
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - HEADER-FT-T7KOZARL_t5a4n7sDm
+    - ROW-f9E9C35Cb6joSbhuJHhOT
+    - ROW-NGfBbn4JkkkzjGwEc6Z8a
+    - ROW-sPDQ6SFkvvKdnXxc-4JTs
+    - HEADER-Dnrv4-HdJU3MfiB0Bv7Cc
+    - ROW-HuxNX_MCHfnXBYN35mgi6
+    - ROW-2QeeUGf22x7uOIVr9NTba
+    - HEADER-ovZbJ8LWkz-WiQRFY80zO
+    - ROW-OGdhLOHNOmjsDbX7A8d_4
+    - ROW-nlY9GrZdEvvsOtxZn4laR
+    - HEADER-UCeA-SeUnp86Nb5dl1ghm
+    - ROW-VzhZ1_z8kqpt1xs6Ptw9g
+    - ROW-z4uC5pLuzgKwQA_YlfTSH
+    - HEADER-UUBQ_1UUVJ55EgDHktJ75
+    - ROW-xVXNH6EXdZhy-u4oVui60
+    - ROW-5lD8_q5XxthtpGgE9vgb2
+    - HEADER-vBq-5gbFwGN_CO3GndoCY
+    - ROW-sSMliXWoceupp2tVx0oaY
+    - ROW-McsgxYjF5319wwqDWIWzs
+    - HEADER-YcNTRA5qt6kB-cIwMSYyn
+    - ROW-t4HZSW3rIUY_09-Xelcaz
+    - ROW-_j1xVWrTymqX4empAbsBf
+    - HEADER-YNjweBS9eaCzmAswccMqg
+    - ROW-xiQ0Nt3bNHkEEsYbMBULT
+    - ROW-i0Asu4bSp3x3dj4YLrQAz
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER-Dnrv4-HdJU3MfiB0Bv7Cc:
+    children: []
+    id: HEADER-Dnrv4-HdJU3MfiB0Bv7Cc
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: 02 | Tomato Spoilage Risk Analytics
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: HEADER
+  HEADER-FT-T7KOZARL_t5a4n7sDm:
+    children: []
+    id: HEADER-FT-T7KOZARL_t5a4n7sDm
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: 01 | Container Climate Monitoring
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: HEADER
+  HEADER-UCeA-SeUnp86Nb5dl1ghm:
+    children: []
+    id: HEADER-UCeA-SeUnp86Nb5dl1ghm
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: 04 | State-Level Tomato Price Spread Analytics
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: HEADER
+  HEADER-UUBQ_1UUVJ55EgDHktJ75:
+    children: []
+    id: HEADER-UUBQ_1UUVJ55EgDHktJ75
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: 05 | Time-to-Spoilage and Intelligent Market Rerouting Analytics
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: HEADER
+  HEADER-YNjweBS9eaCzmAswccMqg:
+    children: []
+    id: HEADER-YNjweBS9eaCzmAswccMqg
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: 08 | Container Health and Automated Alert Monitoring
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: HEADER
+  HEADER-YcNTRA5qt6kB-cIwMSYyn:
+    children: []
+    id: HEADER-YcNTRA5qt6kB-cIwMSYyn
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: 07 | Rerouting Safety Margin Analytics
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: HEADER
+  HEADER-ovZbJ8LWkz-WiQRFY80zO:
+    children: []
+    id: HEADER-ovZbJ8LWkz-WiQRFY80zO
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: 03 | Market Arbitrage Analytics
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: HEADER
+  HEADER-vBq-5gbFwGN_CO3GndoCY:
+    children: []
+    id: HEADER-vBq-5gbFwGN_CO3GndoCY
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: 06 | Intelligent Tomato Market Recommendations
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: HEADER
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: AtmoSync Micro-Climate Analytics
+    type: HEADER
+  MARKDOWN-87hI5jMkm0ONAjj72EDw4:
+    children: []
+    id: MARKDOWN-87hI5jMkm0ONAjj72EDw4
+    meta:
+      code: Compare historical tomato prices across agricultural markets to identify potential market
+        arbitrage opportunities. Higher average modal prices indicate potential selling markets, but actual
+        profitability depends on transportation costs, spoilage risk and market conditions.
+      height: 10
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-OGdhLOHNOmjsDbX7A8d_4
+    type: MARKDOWN
+  MARKDOWN-IwPDJGpl49db7xSU487C4:
+    children: []
+    id: MARKDOWN-IwPDJGpl49db7xSU487C4
+    meta:
+      code: 'Analyze historical tomato price differences across agricultural markets within each state
+        to identify potential arbitrage opportunities. The price spread represents the difference between
+        the highest and lowest average market prices. A provisional threshold of 100 excludes unusually
+        low market averages. These historical price spreads indicate potential opportunities, not actual
+        profits, as transportation costs, spoilage risk and market conditions must also be considered.
+
+        '
+      height: 16
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-VzhZ1_z8kqpt1xs6Ptw9g
+    type: MARKDOWN
+  MARKDOWN-KRJRRFTaIY68ZNixN8lMa:
+    children: []
+    id: MARKDOWN-KRJRRFTaIY68ZNixN8lMa
+    meta:
+      code: Analyze simulated tomato spoilage risk using container temperature and humidity readings.
+        The demonstration risk score ranges from 0 to 100, with higher scores indicating greater modeled
+        risk. This is an illustrative model, not a scientifically validated prediction.
+      height: 10
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-HuxNX_MCHfnXBYN35mgi6
+    type: MARKDOWN
+  MARKDOWN-KWcOSlkn9vgXI5j-wLaD2:
+    children: []
+    id: MARKDOWN-KWcOSlkn9vgXI5j-wLaD2
+    meta:
+      code: This section analyzes the estimated remaining shelf life of tomatoes using container temperature,
+        humidity and spoilage risk scores. It identifies feasible alternative markets by comparing estimated
+        transportation time, remaining shelf life and historical market prices.
+      height: 11
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-xVXNH6EXdZhy-u4oVui60
+    type: MARKDOWN
+  MARKDOWN-PWOHUzVJXnKTqPliau6WC:
+    children: []
+    id: MARKDOWN-PWOHUzVJXnKTqPliau6WC
+    meta:
+      code: Monitors container temperature, humidity, estimated spoilage risk, remaining shelf life, telemetry
+        freshness and alert status.
+      height: 7
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-xiQ0Nt3bNHkEEsYbMBULT
+    type: MARKDOWN
+  MARKDOWN-T55qyO6bR64u2T02oaYfB:
+    children: []
+    id: MARKDOWN-T55qyO6bR64u2T02oaYfB
+    meta:
+      code: Monitor simulated IoT sensor readings across transportation containers. Track temperature,
+        humidity and telemetry trends to identify unfavorable storage conditions and support cold-chain
+        decision-making.
+      height: 9
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-f9E9C35Cb6joSbhuJHhOT
+    type: MARKDOWN
+  MARKDOWN-WvJwTsPX0hR3oSnOYXosI:
+    children: []
+    id: MARKDOWN-WvJwTsPX0hR3oSnOYXosI
+    meta:
+      code: This section identifies the most suitable alternative tomato markets for each container by
+        analyzing historical market prices, estimated transportation distance, travel time and remaining
+        shelf life. The recommendation model prioritizes higher-priced markets that can be reached within
+        the estimated spoilage time, including a two-hour safety buffer.
+      height: 12
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-sSMliXWoceupp2tVx0oaY
+    type: MARKDOWN
+  MARKDOWN-iVu62s-UfYcGYfqX4LSeE:
+    children: []
+    id: MARKDOWN-iVu62s-UfYcGYfqX4LSeE
+    meta:
+      code: This section evaluates the estimated remaining safety margin for each container after accounting
+        for transportation time and a two-hour safety buffer. Positive safety margins indicate feasible
+        market destinations under the demonstration assumptions.
+      height: 10
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-t4HZSW3rIUY_09-Xelcaz
+    type: MARKDOWN
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW-2QeeUGf22x7uOIVr9NTba:
+    children:
+    - CHART-explore-7-1
+    id: ROW-2QeeUGf22x7uOIVr9NTba
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-5lD8_q5XxthtpGgE9vgb2:
+    children:
+    - CHART-explore-10-1
+    id: ROW-5lD8_q5XxthtpGgE9vgb2
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-HuxNX_MCHfnXBYN35mgi6:
+    children:
+    - MARKDOWN-KRJRRFTaIY68ZNixN8lMa
+    id: ROW-HuxNX_MCHfnXBYN35mgi6
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-McsgxYjF5319wwqDWIWzs:
+    children:
+    - CHART-explore-11-1
+    id: ROW-McsgxYjF5319wwqDWIWzs
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-NGfBbn4JkkkzjGwEc6Z8a:
+    children:
+    - CHART-explore-1-1
+    - CHART-explore-2-1
+    - CHART-explore-3-1
+    id: ROW-NGfBbn4JkkkzjGwEc6Z8a
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-OGdhLOHNOmjsDbX7A8d_4:
+    children:
+    - MARKDOWN-87hI5jMkm0ONAjj72EDw4
+    id: ROW-OGdhLOHNOmjsDbX7A8d_4
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-VzhZ1_z8kqpt1xs6Ptw9g:
+    children:
+    - MARKDOWN-IwPDJGpl49db7xSU487C4
+    id: ROW-VzhZ1_z8kqpt1xs6Ptw9g
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-_j1xVWrTymqX4empAbsBf:
+    children:
+    - CHART-explore-12-1
+    id: ROW-_j1xVWrTymqX4empAbsBf
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-f9E9C35Cb6joSbhuJHhOT:
+    children:
+    - MARKDOWN-T55qyO6bR64u2T02oaYfB
+    id: ROW-f9E9C35Cb6joSbhuJHhOT
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-i0Asu4bSp3x3dj4YLrQAz:
+    children:
+    - CHART-explore-13-1
+    id: ROW-i0Asu4bSp3x3dj4YLrQAz
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-nlY9GrZdEvvsOtxZn4laR:
+    children:
+    - CHART-explore-8-1
+    id: ROW-nlY9GrZdEvvsOtxZn4laR
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-sPDQ6SFkvvKdnXxc-4JTs:
+    children:
+    - CHART-explore-4-1
+    - CHART-explore-5-1
+    - CHART-explore-6-1
+    id: ROW-sPDQ6SFkvvKdnXxc-4JTs
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-sSMliXWoceupp2tVx0oaY:
+    children:
+    - MARKDOWN-WvJwTsPX0hR3oSnOYXosI
+    id: ROW-sSMliXWoceupp2tVx0oaY
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-t4HZSW3rIUY_09-Xelcaz:
+    children:
+    - MARKDOWN-iVu62s-UfYcGYfqX4LSeE
+    id: ROW-t4HZSW3rIUY_09-Xelcaz
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-xVXNH6EXdZhy-u4oVui60:
+    children:
+    - MARKDOWN-KWcOSlkn9vgXI5j-wLaD2
+    id: ROW-xVXNH6EXdZhy-u4oVui60
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-xiQ0Nt3bNHkEEsYbMBULT:
+    children:
+    - MARKDOWN-PWOHUzVJXnKTqPliau6WC
+    id: ROW-xiQ0Nt3bNHkEEsYbMBULT
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-z4uC5pLuzgKwQA_YlfTSH:
+    children:
+    - CHART-explore-9-1
+    id: ROW-z4uC5pLuzgKwQA_YlfTSH
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+metadata:
+  color_scheme_domain: []
+  shared_label_colors:
+  - AVG(HUMIDITY_PERCENT)
+  - AVG(TEMPERATURE_C)
+  map_label_colors:
+    AVG(TEMPERATURE_C): '#1FA8C9'
+    AVG(HUMIDITY_PERCENT): '#1FA8C9'
+    MAX_BY(TEMPERATURE_C, EVENT_TIMESTAMP): '#1FA8C9'
+    AVG(DEMO_SPOILAGE_RISK_SCORE): '#1FA8C9'
+    AVG(AVG_MODAL_PRICE): '#1FA8C9'
+    MAX(STATE_PRICE_SPREAD): '#1FA8C9'
+    AVG(DEMO_TIME_TO_SPOILAGE_HOURS): '#1FA8C9'
+    AVG(DEMO_SAFETY_MARGIN_HOURS): '#1FA8C9'
+  label_colors: {}
+  chart_configuration:
+    '2':
+      id: 2
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+    '3':
+      id: 3
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+    '4':
+      id: 4
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+    '5':
+      id: 5
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+    '6':
+      id: 6
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+    '7':
+      id: 7
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+    '8':
+      id: 8
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+    '9':
+      id: 9
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+    '10':
+      id: 10
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 11
+        - 12
+        - 13
+    '11':
+      id: 11
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 12
+        - 13
+    '12':
+      id: 12
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 13
+    '13':
+      id: 13
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+  native_filter_configuration:
+  - id: NATIVE_FILTER-3di52vjDFF5XlGVgqw4H9
+    type: NATIVE_FILTER
+    name: Container ID
+    filterType: filter_select
+    description: Filter container climate and spoilage risk analytics by container ID.
+    targets:
+    - column:
+        name: CONTAINER_ID
+      datasetUuid: 5a0c60b3-f381-4938-8a4d-cf906574683d
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 8
+      - 9
+    controlValues:
+      sortAscending: true
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 10
+    - 11
+    - 12
+    - 13
+    tabsInScope: []
+  - name: Date Range
+    filterType: filter_time
+    description: Filter container telemetry by selected date range.
+    type: NATIVE_FILTER
+    defaultValueQueriesData: null
+    requiredFirst: {}
+    controlValues:
+      enableEmptyFilter: false
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+    id: NATIVE_FILTER-6_AZwonITej2K0x49T-__
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    tabsInScope: []
+  - id: NATIVE_FILTER-d6eHgR0hx_RfSKRpsmUvA
+    type: NATIVE_FILTER
+    name: State
+    filterType: filter_select
+    description: Filter historical tomato market analytics by state.
+    targets:
+    - column:
+        name: STATE
+      datasetUuid: 937dde40-4831-47f6-a14a-ec9c27a8505a
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 10
+      - 11
+      - 12
+      - 13
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+    chartsInScope:
+    - 8
+    - 9
+    tabsInScope: []
+  - id: NATIVE_FILTER-m1FrZWCzLC_Mh4wfZCS1a
+    type: NATIVE_FILTER
+    name: Market
+    filterType: filter_select
+    description: Filter historical tomato prices by agricultural market.
+    targets:
+    - column:
+        name: MARKET
+      datasetUuid: 2531b297-4551-4a8f-b34e-891d9b264184
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+    chartsInScope:
+    - 8
+    tabsInScope: []
+  chart_customization_config: []
+  timed_refresh_immune_slices: []
+  expanded_slices: {}
+  refresh_frequency: 0
+  color_scheme: ''
+  cross_filters_enabled: true
+  default_filters: '{}'
+theme_uuid: null
+version: 1.0.0
